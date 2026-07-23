@@ -1,18 +1,16 @@
+# Trabalho PHP - Lily Petshop
+
 ## Autor
 
 **João Pedro Bohrer Monti**
 
 Curso: Sistemas para Internet
 
-Disciplina: POO Web 1
+Disciplina: Programação Web em PHP
 
 Universidade Federal de Santa Maria - UFSM
 
 ---
-# Trabalho PHP - Lily Petshop
-
-Aluno: João Pedro Bohrer Monti
-
 Projeto desenvolvido para a disciplina de **Programação Web em PHP**.
 
 O sistema representa um Pet Shop e permite que usuários cadastrados realizem o gerenciamento de seus próprios pets.
