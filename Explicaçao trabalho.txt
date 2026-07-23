@@ -1,0 +1,84 @@
+Professor, vou explicar rapidinho como montei o meu trabalho e o motivo das escolhas, só pra deixar tudo claro pra correção.
+
+Primeiro, eu segui tudo que estava no enunciado do PDF: fiz uma tabela de usuários e outra tabela com um tema livre. No meu caso eu escolhi trabalhar com pets, porque combina com o visual que eu já estava usando no começo do semestre (aquele tema de petshop que fiz em outro trabalho). Achei que fazia sentido manter o estilo e aproveitar a ideia.
+
+🔹 Banco de Dados
+
+O banco se chama petshop_trab.
+Tem duas tabelas:
+
+usuario
+
+codigoUsuario (PK)
+
+nome
+
+senha (criptografada)
+
+pet
+
+codigo (PK)
+
+nomePet
+
+telefoneContato (com máscara no sistema)
+
+codigoUsuario (FK obrigatória)
+
+Coloquei a foreign key porque o enunciado pede que cada usuário só consiga ver, editar e excluir os registros dele mesmo, então isso ficou garantido pela FK e também pelas consultas do PHP.
+
+Também deixei criado um usuário para facilitar a sua correção:
+
+👉 Usuário: marcos
+👉 Senha: aula
+
+Assim o senhor não precisa necessariamente criar uma nova conta, a não ser que queira
+
+🔹 Organização do Projeto (tudo em 1 pasta)
+
+No começo eu tinha feito no padrão MVC, mas como o enunciado diz que pode ser tudo na mesma pasta, eu simplifiquei pra deixar o trabalho mais direto, sem perder a lógica.
+Ficou tudo junto: os arquivos PHP, páginas de login, cadastro, CRUD e a conexão com o banco.
+
+Fiz isso para facilitar a execução no XAMPP, porque o professor abre no navegador e já funciona sem precisar navegar por várias pastas.
+
+🔹 Funcionamento do Sistema
+
+O fluxo básico ficou assim:
+
+Login: o usuário entra com nome e senha.
+
+Se estiver correto, inicia a sessão.
+
+O nome do usuário aparece no topo de todas as páginas.
+
+Tem botão de logout também.
+
+Cadastro de usuário:
+
+Impede deixar campos vazios
+
+Verifica se o nome já existe
+
+Senha criptografada com password_hash
+
+Página de listagem dos pets:
+
+Só aparecem os pets do usuário logado
+
+Botões para editar e excluir
+
+Botão para cadastrar novo pet
+
+Cadastro e edição de pet:
+
+Nome do pet
+
+Telefone (com máscara jQuery obrigatória, como o enunciado pede)
+
+Tudo automaticamente vinculado ao código do usuário logado (FK)
+
+Excluir pet:
+
+Só exclui se for do próprio usuário
+
+A ideia foi deixar o sistema simples, limpo e fácil de mexer.
