@@ -1,5 +1,7 @@
 # Trabalho PHP - Lily Petshop
 
+Aluno: João Pedro Bohrer Monti
+
 Projeto desenvolvido para a disciplina de **Programação Web em PHP**.
 
 O sistema representa um Pet Shop e permite que usuários cadastrados realizem o gerenciamento de seus próprios pets.
